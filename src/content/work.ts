@@ -19,7 +19,7 @@ export const workGroups: WorkGroup[] = [
   },
 ];
 
-/** Seven project cards (#work-<id>), grouped by `group`. Primary link: the project's own site, else its repo. */
+/** Eight project cards (one hidden until confirmed) (#work-<id>), grouped by `group`. Primary link: the project's own site, else its repo. */
 export const work: WorkItem[] = [
   {
     id: 'trayt',
@@ -32,12 +32,30 @@ export const work: WorkItem[] = [
     tags: ['health tech', 'leadership', 'compliance'],
     body: [
       'A US behavioral health platform that connects primary care with mental health specialists and helps care teams measure progress between visits. I joined as a senior engineer in 2023 and have led the engineering team since January 2025, owning the security and compliance work that comes with sensitive health data.',
+      'The engineering team works from Nepal, Australia and the US.',
+    ],
+    frameNote: 'Client work under NDA.',
+    links: [],
+    confirmed: false,
+  },
+  {
+    id: 'health-platform',
+    group: 'client',
+    title: 'behavioral health platform',
+    dateLine: 'jul 2023 → · lead engineer',
+    meta: 'Leapfrog Technology, for a US health-tech client',
+    summary:
+      'A US platform that links primary care with mental health specialists and tracks progress between visits. I have led its engineering team since 2025.',
+    tags: ['health tech', 'leadership', 'security', 'compliance'],
+    body: [
+      'A US behavioral health platform used by care teams, providers, patients and caregivers. It helps primary care providers reach mental health specialists, helps care teams coordinate, and gives patients and caregivers simple check-ins between visits, so clinicians can see progress and step in early.',
+      'I joined as a senior engineer in 2023 and have led the engineering team since January 2025. I own the technical decisions, how the platform holds up in production, and the security and compliance work that comes with sensitive health data. I also grow the engineers on the team and plan the roadmap with product, design and client leadership.',
       'The team sits in Nepal, Australia and the US.',
     ],
     frameNote:
       'Client work under NDA, so there is no code or screenshots here.',
     links: [],
-    confirmed: false,
+    confirmed: true,
   },
   {
     id: 'tz-converter',

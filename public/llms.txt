@@ -33,6 +33,10 @@ The site is a single page. Each section has an anchor.
 
 ## Projects
 
+Client work:
+
+- behavioral health platform: a US platform that connects primary care with mental health specialists and helps care teams measure progress between visits; he has led its engineering team at Leapfrog Technology since January 2025 (client work under NDA)
+
 Products and tools:
 
 - [tz converter](https://tz.nihal.com.np/): browser extension that converts times on a page between time zones (Chrome, Edge, Brave, Firefox)
