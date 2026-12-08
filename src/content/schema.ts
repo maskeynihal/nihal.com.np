@@ -15,6 +15,7 @@ export const Link = z.strictObject({ label: text, href: url });
 
 export const WORK_IDS = [
   'trayt',
+  'health-platform',
   'tz-converter',
   'sprintnudge',
   'underhood',
@@ -308,7 +309,7 @@ export type Holiday = z.infer<typeof Holiday>;
 export type Copy = z.infer<typeof Copy>;
 export type GithubData = z.infer<typeof GithubData>;
 
-export const WorkList = z.array(WorkItem).length(7);
+export const WorkList = z.array(WorkItem).length(8);
 export const PRList = z
   .array(PR)
   .refine(

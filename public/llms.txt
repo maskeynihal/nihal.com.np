@@ -2,12 +2,12 @@
 
 > Lead software engineer in Kathmandu, Nepal. Leads health-tech engineering at Leapfrog Technology.
 
-Nihal is lead engineer at Leapfrog Technology, where his team builds a US health-tech platform. He joined Leapfrog as an intern in 2020 and has led engineering teams there since 2021. He owns the platform's architecture and the security and compliance work that comes with sensitive health data. He leads across the US, Australia and Nepal.
+Nihal is lead engineer at Leapfrog Technology, where he leads the engineering team behind a US behavioral health platform that connects primary care with mental health specialists and helps care teams measure progress between visits. He joined Leapfrog as an intern in 2020, and has led engineering teams there since 2021. He is responsible for platform reliability and the security and compliance work that comes with sensitive health data, and he grows engineers into leads. He leads across the US, Australia and Nepal.
 
 He studied computer engineering at Kantipur Engineering College, Tribhuvan University (2021).
 
 - Location: Kathmandu, Nepal (UTC+5:45)
-- Focus: health tech, cloud architecture, engineering leadership
+- Focus: health tech, platform architecture, engineering leadership
 - Open to: consulting, mentorship, speaking
 - Contact: contact@nihal.com.np
 
@@ -32,6 +32,10 @@ The site is a single page. Each section has an anchor.
 - [Site source](https://github.com/maskeynihal/nihal.com.np)
 
 ## Projects
+
+Client work:
+
+- behavioral health platform: a US platform that connects primary care with mental health specialists and helps care teams measure progress between visits; he has led its engineering team at Leapfrog Technology since January 2025 (client work under NDA)
 
 Products and tools:
 

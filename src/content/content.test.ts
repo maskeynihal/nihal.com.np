@@ -46,9 +46,10 @@ describe('content files', () => {
     expect(() => validateAll()).not.toThrow();
   });
 
-  it('has seven work cards with the required ids', () => {
+  it('has eight work cards with the required ids', () => {
     expect(work.map((w) => w.id)).toEqual([
       'trayt',
+      'health-platform',
       'tz-converter',
       'sprintnudge',
       'underhood',

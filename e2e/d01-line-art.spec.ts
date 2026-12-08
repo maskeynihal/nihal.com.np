@@ -3,6 +3,7 @@ import { test, expect } from './fixtures';
 
 const ids = [
   'trayt',
+  'health-platform',
   'tz-converter',
   'sprintnudge',
   'underhood',
