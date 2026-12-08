@@ -29,8 +29,8 @@ export const copy = {
   },
   titleBlock: {
     name: 'nihal maskey',
-    kicker: 'lead software engineer · kathmandu, nepal',
-    line: 'Lead engineer at Leapfrog Technology. I lead the team that designs and ships health-tech software, from architecture to production.',
+    kicker: 'principal engineer · kathmandu, nepal',
+    line: 'Principal engineer at Leapfrog Technology. I set the technical direction for teams that build health-tech software, from first design to production.',
     email: 'contact@nihal.com.np',
     timeLabel: 'kathmandu · utc+5:45',
     seeProjects: 'see the projects →',
@@ -48,16 +48,16 @@ export const copy = {
   },
   about: {
     paragraphs: [
-      "I'm a lead software engineer in Kathmandu, Nepal. I joined Leapfrog Technology as an intern in 2020 and have led engineering teams there since 2021.",
-      "Today I lead the engineering team behind a US health-tech platform. I own its architecture and the security and compliance work that comes with sensitive health data. I also mentor engineers, set the team's engineering standards, and work with product and design on what ships next.",
-      "I lead across the US, Australia and Nepal, so I write clear specs and run code reviews that raise the team's standard.",
+      "I'm a principal engineer in Kathmandu, Nepal. I joined Leapfrog Technology as an intern in 2020, have led engineering teams there since 2021, and became a principal engineer in 2026.",
+      'Today I set the technical direction for a US behavioral health platform. It helps primary care providers reach mental health specialists, helps care teams coordinate, and gives patients and caregivers simple check-ins between visits, so clinicians can measure progress and step in early. I am responsible for how the platform holds up, and for the security and compliance work that comes with sensitive health data.',
+      'I lead across the US, Australia and Nepal. Most of my week goes to decisions that last: how the platform grows, what we standardise across teams, and which risks we retire before they cost anyone. I grow engineers into leads, review designs and code, plan the roadmap with product and client leadership, and keep decisions written down where everyone can find them.',
     ],
     facts: [
       { label: 'location', value: 'Kathmandu, Nepal' },
-      { label: 'role', value: 'Lead Engineer, Leapfrog Technology' },
+      { label: 'role', value: 'Principal Engineer, Leapfrog Technology' },
       {
         label: 'focus',
-        value: 'Health tech, cloud architecture, engineering leadership',
+        value: 'Health tech, platform architecture, engineering leadership',
       },
       {
         label: 'open to',
@@ -98,7 +98,7 @@ export const copy = {
       {
         label: 'skills',
         title: 'What I work on',
-        text: 'Full-stack web products, cloud architecture, security and compliance for sensitive data, and leading and mentoring engineering teams.',
+        text: 'Technical strategy, full-stack web products, cloud architecture, security and compliance for sensitive data, and growing engineers into leads.',
       },
     ],
   },
@@ -134,12 +134,12 @@ export const copy = {
     sourceHref: 'https://github.com/maskeynihal/nihal.com.np',
   },
   meta: {
-    title: 'Nihal Maskey · Lead Software Engineer in Kathmandu, Nepal',
+    title: 'Nihal Maskey · Principal Engineer in Kathmandu, Nepal',
     description:
-      'Nihal Maskey is a lead software engineer in Kathmandu, Nepal. He leads health-tech engineering at Leapfrog Technology.',
+      'Nihal Maskey is a principal engineer in Kathmandu, Nepal. He sets the technical direction for health-tech engineering at Leapfrog Technology.',
     keywords:
-      'Nihal Maskey, software engineer in Nepal, software engineer Kathmandu, lead engineer Nepal, team lead Nepal, team lead Kathmandu, lead engineer at Leapfrog Technology, healthcare software engineer, health tech engineer Nepal, full stack developer Nepal, React developer Nepal, Node.js developer Kathmandu, TypeScript engineer, AWS engineer Nepal, Laravel developer Nepal, engineering manager Nepal',
-    ogAlt: 'Nihal Maskey, lead software engineer, Kathmandu, Nepal',
+      'Nihal Maskey, principal engineer Nepal, principal engineer Kathmandu, principal engineer at Leapfrog Technology, software engineer in Nepal, software engineer Kathmandu, lead engineer Nepal, team lead Nepal, team lead Kathmandu, lead engineer at Leapfrog Technology, healthcare software engineer, health tech engineer Nepal, behavioral health software engineer, full stack developer Nepal, React developer Nepal, Node.js developer Kathmandu, TypeScript engineer, AWS engineer Nepal, Laravel developer Nepal, engineering manager Nepal',
+    ogAlt: 'Nihal Maskey, principal engineer, Kathmandu, Nepal',
   },
   notFound: {
     title: 'nothing here · nihal maskey',

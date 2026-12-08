@@ -7,7 +7,7 @@ describe('buildPerson', () => {
     expect(p['@type']).toBe('Person');
     expect(p.name).toBe('Nihal Maskey');
     expect(p.url).toBe('https://nihal.com.np');
-    expect(p.jobTitle).toBe('Lead Software Engineer');
+    expect(p.jobTitle).toBe('Principal Engineer');
     expect(p.worksFor).toEqual({
       '@type': 'Organization',
       name: 'Leapfrog Technology',

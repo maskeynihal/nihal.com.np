@@ -16,7 +16,7 @@ const png = (size: number, file: string) =>
     .png()
     .toFile(`public/${file}`);
 
-const og = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="${BLUE}"/><text x="80" y="360" font-family="Georgia, serif" font-size="120" font-weight="700" fill="#fff">nihal maskey</text><text x="84" y="430" font-family="Menlo, monospace" font-size="32" fill="#fff" fill-opacity="0.8">lead engineer, kathmandu</text></svg>`;
+const og = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="${BLUE}"/><text x="80" y="360" font-family="Georgia, serif" font-size="120" font-weight="700" fill="#fff">nihal maskey</text><text x="84" y="430" font-family="Menlo, monospace" font-size="32" fill="#fff" fill-opacity="0.8">principal engineer, kathmandu</text></svg>`;
 
 await Promise.all([
   png(32, 'favicon-32.png'),

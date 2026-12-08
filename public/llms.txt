@@ -1,13 +1,13 @@
 # Nihal Maskey
 
-> Lead software engineer in Kathmandu, Nepal. Leads health-tech engineering at Leapfrog Technology.
+> Principal engineer in Kathmandu, Nepal. Sets the technical direction for health-tech engineering at Leapfrog Technology.
 
-Nihal is lead engineer at Leapfrog Technology, where his team builds a US health-tech platform. He joined Leapfrog as an intern in 2020 and has led engineering teams there since 2021. He owns the platform's architecture and the security and compliance work that comes with sensitive health data. He leads across the US, Australia and Nepal.
+Nihal is a principal engineer at Leapfrog Technology, where he sets the technical direction for a US behavioral health platform that connects primary care with mental health specialists and helps care teams measure progress between visits. He joined Leapfrog as an intern in 2020, has led engineering teams there since 2021, and became a principal engineer in 2026. He is responsible for platform reliability and the security and compliance work that comes with sensitive health data, and he grows engineers into leads. He leads across the US, Australia and Nepal.
 
 He studied computer engineering at Kantipur Engineering College, Tribhuvan University (2021).
 
 - Location: Kathmandu, Nepal (UTC+5:45)
-- Focus: health tech, cloud architecture, engineering leadership
+- Focus: health tech, platform architecture, engineering leadership
 - Open to: consulting, mentorship, speaking
 - Contact: contact@nihal.com.np
 

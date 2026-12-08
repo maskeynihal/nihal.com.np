@@ -54,7 +54,7 @@ h1{margin:0;font:600 76px/1 'Fraunces',Georgia,serif;letter-spacing:-.01em}
 .rev{margin:22px 0 0;padding-top:14px;border-top:1px solid rgba(10,28,107,.25);font:400 18px/1 'JetBrains Mono',ui-monospace,monospace}
 </style>
 <div class="poster">${poster}</div>
-<div class="block"><h1>${copy.titleBlock.name}</h1><p class="role">${copy.meta.ogAlt.replace(/^nihal maskey, /, '')}</p><p class="rev">rev 2026.11 · sheet 1 of 1 · scale 1:1</p></div>`;
+<div class="block"><h1>${copy.titleBlock.name}</h1><p class="role">${copy.meta.ogAlt.replace(/^nihal maskey, /i, '')}</p><p class="rev">rev 2026.12 · sheet 1 of 1 · scale 1:1</p></div>`;
 }
 
 async function main() {
