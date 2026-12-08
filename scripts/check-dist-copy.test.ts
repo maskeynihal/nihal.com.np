@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -127,6 +127,8 @@ describe('checkDistCopy and cli', () => {
     ]);
   });
   it('real build output is clean when dist exists', () => {
+    // CI runs the unit tests before the build, so dist may not exist yet.
+    if (!existsSync('dist')) return;
     const r = spawnSync('pnpm', ['exec', 'tsx', 'scripts/check-dist-copy.ts'], {
       encoding: 'utf8',
     });
