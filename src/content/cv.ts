@@ -3,26 +3,14 @@ import type { CvRow } from './schema';
 /** CV table, from docs/specs/02-copy.md section 3 (#cv). Bullets are plain text under each role. */
 export const cv: CvRow[] = [
   {
-    when: '2026 →',
-    role: 'Principal Engineer',
-    org: 'Leapfrog Technology',
-    details: [
-      'Set technical direction for a US behavioral health platform used by care teams, providers, patients and caregivers.',
-      'Own platform reliability, security and compliance for sensitive health data.',
-      'Grow engineers into leads and set engineering standards across teams.',
-      'Plan the roadmap and delivery with product and client leadership.',
-    ],
-    confirmed: true,
-  },
-  {
-    when: '2025 → 2026',
+    when: '2025 →',
     role: 'Lead Engineer',
     org: 'Leapfrog Technology',
     details: [
-      'Led the engineering team for a US health-tech platform.',
-      'Owned technical decisions, security and compliance for sensitive health data.',
-      'Mentored engineers and set engineering and security standards.',
-      'Worked with product and design on what ships next.',
+      'Lead the engineering team for a US behavioral health platform used by care teams, providers, patients and caregivers.',
+      'Own technical decisions, platform reliability, and security and compliance for sensitive health data.',
+      'Grow engineers and set engineering and security standards across the team.',
+      'Plan the roadmap and delivery with product, design and client leadership.',
     ],
     confirmed: true,
   },

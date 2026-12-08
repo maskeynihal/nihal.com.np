@@ -8,7 +8,7 @@ export const site = {
   themeColor: '#1F3FE0',
   person: {
     name: 'Nihal Maskey',
-    jobTitle: 'Principal Engineer',
+    jobTitle: 'Lead Software Engineer',
     firstName: 'Nihal',
     lastName: 'Maskey',
     email: 'contact@nihal.com.np',

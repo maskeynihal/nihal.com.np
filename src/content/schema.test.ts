@@ -270,7 +270,7 @@ describe('Copy', () => {
     rejects(Copy, omit(copy, 'consoleLine'));
   });
   it('has the owner sentence as the single title block line', () =>
-    expect(copy.titleBlock.line).toMatch(/^Principal engineer at Leapfrog/));
+    expect(copy.titleBlock.line).toMatch(/^Lead engineer at Leapfrog/));
 });
 
 describe('GithubData', () => {

@@ -25,13 +25,13 @@ export const work: WorkItem[] = [
     id: 'trayt',
     group: 'client',
     title: 'trayt health',
-    dateLine: 'jul 2023 → · principal engineer',
+    dateLine: 'jan 2025 → · lead engineer',
     meta: 'Leapfrog Technology, for Trayt Health',
     summary:
-      'A US behavioral health platform. I joined as a senior engineer in 2023, led the team from 2025, and set its technical direction today.',
+      'A US behavioral health platform. I joined as a senior engineer in 2023 and have led the engineering team since January 2025.',
     tags: ['health tech', 'leadership', 'compliance'],
     body: [
-      'A US behavioral health platform that connects primary care with mental health specialists and helps care teams measure progress between visits. I joined as a senior engineer in 2023, led the engineering team from January 2025, and now set its technical direction, with the security and compliance work that comes with sensitive health data.',
+      'A US behavioral health platform that connects primary care with mental health specialists and helps care teams measure progress between visits. I joined as a senior engineer in 2023 and have led the engineering team since January 2025, owning the security and compliance work that comes with sensitive health data.',
       'The team sits in Nepal, Australia and the US.',
     ],
     frameNote:

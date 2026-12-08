@@ -35,9 +35,7 @@ export const pending = {
   },
   /** Keyed by `${when} | ${role}`. */
   cv: {
-    '2025 → 2026 | Lead Engineer': [
-      '[CONFIRM] append ", for Trayt Health" to org.',
-    ],
+    '2025 → | Lead Engineer': ['[CONFIRM] append ", for Trayt Health" to org.'],
     '2023 → 2025 | Senior Software Engineer': [
       '[CONFIRM] append ", for Trayt Health" to org.',
     ],
